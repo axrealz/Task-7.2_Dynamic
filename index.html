@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Form</title>
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            margin:40px;
+        }
+        form{
+            margin-bottom:20px;
+        }
+        table, th, td{
+            border:1px solid black;
+            border-collapse: collapse;
+            padding:8px;
+        }
+        .error{
+            color:red;
+            margin-top:10px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>User Information Form</h2>
+
+<form id="userForm">
+    <input type="text" id="firstName" placeholder="First Name"><br><br>
+    <input type="text" id="lastName" placeholder="Last Name"><br><br>
+    <input type="number" id="age" placeholder="Age"><br><br>
+
+    <select id="gender">
+        <option value="">Select Gender</option>
+        <option>Male</option>
+        <option>Female</option>
+        <option>Other</option>
+    </select><br><br>
+
+    <button type="submit">Submit</button>
+
+    <div id="errorMsg" class="error"></div>
+</form>
+
+<h2>Submitted Data</h2>
+<table>
+    <thead>
+        <tr>
+            <th>First Name</th>
+            <th>Last Name</th>
+            <th>Age</th>
+            <th>Gender</th>
+        </tr>
+    </thead>
+    <tbody id="tableBody"></tbody>
+</table>
+
+<script src="script.js"></script>
+</body>
+</html>
